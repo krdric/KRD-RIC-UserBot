@@ -1,0 +1,24 @@
+# Account state and credentials
+.krd-ric/
+*.session*
+*.sqlite*
+*.db*
+.env*
+api
+v2.json
+v2.tmp
+OPENAI_API_KEY
+ALERT_TOKEN
+*.pem
+*.key
+*.log
+*.zip
+# Local development
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
